@@ -1,0 +1,20 @@
+feature,test,p_value,significant
+status,Chi-square,1.2189020722893755e-26,True
+credit_history,Chi-square,1.279187295675096e-12,True
+duration,Mann-Whitney U,7.981665531518925e-11,True
+savings,Chi-square,2.761214238568249e-07,True
+property,Chi-square,2.8584415733250017e-05,True
+housing,Chi-square,0.00011167465374597664,True
+purpose,Chi-square,0.00011574910079691586,True
+age,Mann-Whitney U,0.00039127735615298106,True
+employment_duration,Chi-square,0.0010454523491402541,True
+other_installment_plans,Chi-square,0.0016293178186473534,True
+monthly_burden,Mann-Whitney U,0.0029921815333718753,True
+amount,Mann-Whitney U,0.005917609166184079,True
+installment_rate,Mann-Whitney U,0.019860046970362137,True
+other_debtors,Chi-square,0.036055954027247206,True
+number_credits,Mann-Whitney U,0.1348189095343981,False
+telephone,Chi-square,0.27887615430357426,False
+job,Chi-square,0.5965815918843433,False
+people_liable,Mann-Whitney U,0.9242355855949411,False
+present_residence,Mann-Whitney U,0.9357824054306769,False
